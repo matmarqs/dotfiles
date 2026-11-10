@@ -129,3 +129,11 @@ inoremap <M-b> <S-Left>
 inoremap <M-f> <S-Right>
 inoremap <M-d> <C-o>de
 inoremap <C-k> <C-o>d$
+
+" Ativa o suporte ao mouse em todos os modos (Normal, Inserção, Visual, etc.)
+set mouse=a
+
+" Corrige o protocolo de mouse especificamente para o st (suckless terminal)
+if &term =~ '^st' || &term =~ '^screen' || &term =~ '^tmux'
+    set ttymouse=sgr
+endif
