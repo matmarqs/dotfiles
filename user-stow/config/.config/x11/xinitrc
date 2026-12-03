@@ -13,7 +13,7 @@ xset s noblank
 
 # === DUAL MONITOR SETUP ===
 if xrandr --query | grep -q 'DP2 connected'; then
-    xrandr --output DP1 --auto --primary --output DP2 --auto --right-of DP1
+    xrandr --output DP2 --auto --primary --output DP1 --auto --right-of DP2
 fi
 
 # clipboard managers

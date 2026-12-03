@@ -82,6 +82,7 @@ set hlsearch
 set number relativenumber
 set ruler
 set ignorecase
+set smartcase
 
 set conceallevel=0
 hi link HelpBar Normal

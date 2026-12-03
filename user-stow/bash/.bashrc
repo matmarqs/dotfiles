@@ -78,5 +78,6 @@ activate_venv() {
 
 alias pyv="activate_venv"
 alias fd="fd -u"
+alias e="emacsclient -nw -a '' -c"
 
 . ~/.bash_env
