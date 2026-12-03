@@ -49,4 +49,4 @@ alias \
     ta="tmux a -t " \
     tn="tmux new -s " \
     tl="tmux ls" \
-    p="ping -c 3 google.com"
+    p="ping -c 3 github.com"
