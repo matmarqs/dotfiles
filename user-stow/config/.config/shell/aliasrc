@@ -7,6 +7,7 @@ done; unset command
 
 # colors for commands
 alias \
+    l="ls -hN --color=auto --group-directories-first" \
     ls="ls -hN --color=auto --group-directories-first" \
     la='ls -A' \
     ll='ls -lA' \
