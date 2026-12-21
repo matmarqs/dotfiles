@@ -7,7 +7,7 @@ dyncfg="$(dirname "$0")"
 gtk2_rc="$HOME/.config/gtk-2.0/gtkrc"
 gtk3_settings="$HOME/.config/gtk-3.0/settings.ini"
 zathura_config="$HOME/.config/zathura/zathurarc"
-wplight="$HOME/Pictures/wallpapers/aegis.jpg"
+wplight="$HOME/Pictures/wallpapers/black-wallpaper.png"
 wpdark="$HOME/Pictures/wallpapers/black-wallpaper.png"
 
 toDark() {
